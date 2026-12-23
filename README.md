@@ -1,46 +1,50 @@
-# IncluZone — Aplicativo Mobile
+<p align="right">
+  <strong>🇺🇸 English</strong> | <a href="./README.pt-br.md">🇧🇷 Ler em Português</a>
+</p>
 
-> **Acessibilidade mais perto de todos.**
+# IncluZone — Mobile App
 
-[![Site Oficial](https://img.shields.io/badge/Site_Oficial-064579?style=for-the-badge&logo=vercel&logoColor=white)](https://incluzone.vercel.app/)
+> **Accessibility closer to everyone.**
+
+[![Official Website](https://img.shields.io/badge/Official_Website-064579?style=for-the-badge&logo=vercel&logoColor=white)](https://incluzone.vercel.app/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/incluzone.tcc/)
-[![Repositório Web](https://img.shields.io/badge/Repositório_Web-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mateusmenezesdev/incluzone-web)
+[![Web Repository](https://img.shields.io/badge/Web_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mateusmenezesdev/incluzone-web)
 
-O **IncluZone** é um aplicativo mobile desenvolvido como Trabalho de Conclusão de Curso (TCC) do curso Técnico em Desenvolvimento de Sistemas pela **Etec**. A plataforma utiliza tecnologia colaborativa e inteligência artificial para mapear, localizar e monitorar vagas de estacionamento acessíveis, promovendo autonomia e segurança na mobilidade urbana.
+**IncluZone** is a mobile application developed as a Capstone Project (TCC) for the Technical Course in Systems Development at **Etec** (Brazil). The platform combines crowdsourced mapping and artificial intelligence to locate, register, and monitor accessible parking spaces, promoting autonomy and safety in urban mobility.
 
 ---
 
-## 📱 Demonstração
+## 📱 Demo
 
 <p align="center">
-  <img src="./docs/demo.webp" alt="Demonstração do aplicativo IncluZone" width="300" />
+  <img src="./docs/demo.webp" alt="IncluZone mobile app demonstration" width="300" />
 </p>
 
 ---
 
-## 🎯 Problema e Propósito
+## 🎯 Problem & Purpose
 
-Encontrar vagas reservadas disponíveis, lidar com o uso indevido desses espaços e a falta de monitoramento eficiente dificultam a rotina de pessoas que dependem de acessibilidade. O IncluZone centraliza essas informações em um mapa interativo voltado para vagas destinadas a:
+Finding available reserved parking spaces, dealing with misuse of these spots, and the lack of efficient monitoring create daily barriers for people who rely on urban accessibility. IncluZone centralizes this information in an interactive map covering spaces designated for:
 
-- **PcD** (Pessoas com Deficiência)
-- **Idosos**
-- **Gestantes**
-- **TEA** (Transtorno do Espectro Autista)
-
----
-
-## ✨ Funcionalidades Principais
-
-- **Mapa Interativo com Filtros:** Visualização de vagas cadastradas via OpenStreetMap com filtros por categoria, exibindo localização, endereço e foto do local.
-- **Modo Offline Inteligente:** Detecção de conectividade Wi-Fi que carrega o mapa offline por meio de cache quando necessário.
-- **Pré-registro de Vagas com Validação por IA:** Usuários podem enviar localização, tipo de vaga e fotografia; a **IA Gemini** analisa a imagem para validar se a vaga realmente existe antes de exibi-la no mapa.
-- **Registro de Uso Indevido:** Possibilidade de reportar situações irregulares em vagas reservadas.
-- **Autenticação e Histórico:** Login seguro com Google OAuth (via Supabase) e tela de histórico para consultar e gerenciar os registros realizados.
-- **Acessibilidade na Interface:** Controles dedicados para aumentar e diminuir o tamanho da fonte, alto contraste, ícones de fácil identificação e fluxo direto com menu lateral.
+- **PwD** (People with Disabilities)
+- **Elderly people**
+- **Pregnant women**
+- **ASD** (Autism Spectrum Disorder)
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## ✨ Key Features
+
+- **Interactive Map with Filters:** Browse registered parking spaces via OpenStreetMap with category filters, displaying exact location, address, and site photo.
+- **Smart Offline Mode:** Automatic Wi-Fi connectivity detection that loads cached map tiles offline whenever needed.
+- **AI-Validated Spot Pre-Registration:** Users submit location, spot type, and a photo; **Google Gemini AI** analyzes the image to verify that the accessible parking spot actually exists before publishing it to the map.
+- **Misuse Reporting:** Allows users to log and report irregular use of reserved spaces.
+- **Authentication & History:** Secure Google OAuth login (powered by Supabase) and a history screen to view and manage submitted records.
+- **Accessibility-First UI:** Built-in font size adjustment controls (increase/decrease), high contrast, clear iconography, and a streamlined side-menu navigation flow.
+
+---
+
+## 🛠️ Tech Stack
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
@@ -49,57 +53,57 @@ Encontrar vagas reservadas disponíveis, lidar com o uso indevido desses espaço
 ![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=for-the-badge&logo=openstreetmap&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-- **Front-end Mobile:** Flutter e Dart (foco em Android)
-- **Back-end & Banco de Dados:** Supabase (PostgreSQL) e autenticação Google OAuth
-- **Mapas & Geolocalização:** OpenStreetMap com suporte a cache offline
-- **Inteligência Artificial:** API do Google Gemini para validação de imagens
+- **Mobile Front-end:** Flutter & Dart (Android-focused)
+- **Back-end & Database:** Supabase (PostgreSQL) with Google OAuth authentication
+- **Maps & Geolocation:** OpenStreetMap with offline cache support
+- **Artificial Intelligence:** Google Gemini API for image validation
 
 ---
 
-## 🌍 Impacto Social e Legislação
+## 🌍 Social Impact & Legislation
 
-O projeto está alinhado à **Agenda 2030 da ONU** e à legislação brasileira de acessibilidade:
+This project aligns with the **UN 2030 Agenda** and Brazilian accessibility laws:
 
-- **ODS 10 (Redução das Desigualdades):** Promove inclusão e autonomia para pessoas com dificuldades de mobilidade.
-- **ODS 11 (Cidades e Comunidades Sustentáveis):** Contribui para espaços urbanos mais acessíveis e inclusivos.
-- **Lei nº 10.098/2000 e Decreto nº 5.296/2004:** Ao mapear locais com vagas acessíveis, o aplicativo incentiva o cumprimento das normas legais e conscientiza a população sobre direitos de acessibilidade.
+- **SDG 10 (Reduced Inequalities):** Promotes inclusion and autonomy for individuals facing mobility barriers.
+- **SDG 11 (Sustainable Cities and Communities):** Contributes to more inclusive and accessible urban environments.
+- **Brazilian Law No. 10,098/2000 & Decree No. 5,296/2004:** By mapping locations with accessible parking spaces, the app highlights compliance, encourages adherence to accessibility standards, and raises public awareness.
 
 ---
 
-## 📁 Estrutura do Projeto
+## 📁 Project Structure
 
 ```text
-├── android/               # Configurações nativas Android
-├── assets/                # Imagens, ícones e recursos estáticos
-├── docs/                  # Documentação e mídia do projeto
-├── lib/                   # Código-fonte principal em Dart/Flutter
-├── analysis_options.yaml  # Regras de lint e boas práticas
-└── pubspec.yaml           # Dependências e metadados do app
+├── android/               # Native Android configuration
+├── assets/                # Images, icons, and static resources
+├── docs/                  # Project documentation and media
+├── lib/                   # Main Dart/Flutter source code
+├── analysis_options.yaml  # Lint rules and code quality settings
+└── pubspec.yaml           # Dependencies and app metadata
 ```
 
 ---
 
-## 🚀 Como Executar Localmente
+## 🚀 Running Locally
 
-1. Certifique-se de ter o [Flutter SDK](https://docs.flutter.dev/get-started/install) instalado.
-2. Clone o repositório:
+1. Make sure you have the [Flutter SDK](https://docs.flutter.dev/get-started/install) installed.
+2. Clone the repository:
    ```bash
    git clone [https://github.com/mateusmenezesdev/incluzone-app.git](https://github.com/mateusmenezesdev/incluzone-app.git)
    cd incluzone-app
    ```
-3. Instale as dependências:
+3. Install dependencies:
    ```bash
    flutter pub get
    ```
-4. Configure as credenciais necessárias (Supabase e API do Gemini) e execute o aplicativo:
+4. Configure the required credentials (Supabase and Google Gemini API) and run the app:
    ```bash
    flutter run
    ```
 
 ---
 
-## 🔗 Links do Projeto
+## 🔗 Project Links
 
-- 🌐 **Site de divulgação e download do APK:** [incluzone.vercel.app](https://incluzone.vercel.app/)
-- 💻 **Repositório do site:** [mateusmenezesdev/incluzone-web](https://github.com/mateusmenezesdev/incluzone-web)
+- 🌐 **Official website & APK download:** [incluzone.vercel.app](https://incluzone.vercel.app/)
+- 💻 **Website repository:** [mateusmenezesdev/incluzone-web](https://github.com/mateusmenezesdev/incluzone-web)
 - 📸 **Instagram:** [@incluzone.tcc](https://www.instagram.com/incluzone.tcc/)
